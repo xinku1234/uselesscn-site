@@ -128,6 +128,28 @@ if playful_tool_page_path.exists():
 
 for new_site_id in ["slow-roads", "oimo-life", "google-gravity"]:
     require(any(s.get("id") == new_site_id for s in sites), f"site pool includes {new_site_id}")
+
+free_games_path = ROOT / "free-browser-games.html"
+require(free_games_path.exists(), "free browser games SEO page exists")
+if free_games_path.exists():
+    free_games = free_games_path.read_text(encoding="utf-8")
+    for phrase in [
+        "Free Browser Games for Quick Breaks",
+        "Curated free browser game picks",
+        "Free browser games FAQ",
+        "Cookie Clicker",
+        "The Wiki Game",
+        "Akinator",
+        "Hextris",
+        "Sponsor slot",
+        "FAQPage",
+    ]:
+        require(phrase in free_games, f"free browser games page contains: {phrase}")
+    require("https://uselesscn.cyou/free-browser-games.html" in sitemap, "sitemap includes free browser games page")
+    require("Free browser games for quick breaks" in llms_text, "llms.txt includes free browser games page")
+    index_text = (ROOT / "index.html").read_text(encoding="utf-8")
+    require("free-browser-games.html" in index_text, "homepage links free browser games page")
+require("https://uselesscn.cyou/advertise.html" in llms_text, "llms.txt includes sponsor review page")
 robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
 require("ai-input=yes" in robots and "ai-train=no" in robots, "robots declares AI search input allowed and AI training reserved")
 
@@ -158,6 +180,11 @@ if affiliate_file.exists():
 adv_html = (ROOT / "advertise.html").read_text(encoding="utf-8")
 require("Monetization &amp; Partner Status" in adv_html, "advertise.html mentions monetization and partner status")
 require("Starter Sponsor" in adv_html, "advertise.html defines starter sponsor")
+require("Request a sponsor review" in adv_html, "advertise.html provides a sponsor-review CTA")
+require("mailto:xie565699861@gmail.com?subject=UselessCN%20sponsor%20review" in adv_html, "advertise.html sponsor CTA uses the contact email")
+require("What sponsors receive" in adv_html, "advertise.html explains sponsor deliverables")
+require("editorial review" in adv_html.lower(), "advertise.html keeps editorial review language")
+require("placement brief" in adv_html.lower(), "advertise.html provides a placement brief prompt")
 
 if errors:
     print("GEO verification failed:")

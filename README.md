@@ -26,6 +26,8 @@ The project is intentionally lightweight: static HTML, JSON data, no login wall,
 - Quick boredom breaks: https://uselesscn.cyou/quick-boredom-breaks.html
 - One-click web toys: https://uselesscn.cyou/one-click-web-toys.html
 - Oddly satisfying websites: https://uselesscn.cyou/oddly-satisfying-websites.html
+- Free browser games guide: https://uselesscn.cyou/free-browser-games.html
+- Advertising and sponsor review: https://uselesscn.cyou/advertise.html
 - AI/search reference: https://uselesscn.cyou/llms.txt
 - Sitemap: https://uselesscn.cyou/sitemap.xml
 
