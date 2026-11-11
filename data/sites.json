@@ -3706,5 +3706,26 @@
     "last_http_code": 200,
     "last_latency_ms": 36,
     "last_checked_at": "2026-09-20T08:07:46Z"
+  },
+  {
+    "id": "rubber-duck-machine",
+    "title": "Rubber Duck Machine",
+    "url": "https://distractory.com/rubber-duck-machine/",
+    "description": "Load the machine, pull the lever, and stamp serial numbers onto rubber ducks with a live synchronized global counter.",
+    "category": "Pointless Interaction",
+    "language": "en",
+    "tags": [
+      "ducks",
+      "interactive",
+      "fidget",
+      "toy",
+      "counter"
+    ],
+    "status": "alive",
+    "featured": true,
+    "added_at": "2026-11-10",
+    "last_http_code": 200,
+    "last_latency_ms": 320,
+    "last_checked_at": "2026-11-10T14:45:00Z"
   }
 ]
