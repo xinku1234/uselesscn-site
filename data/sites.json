@@ -3727,5 +3727,26 @@
     "last_http_code": 200,
     "last_latency_ms": 320,
     "last_checked_at": "2026-11-10T14:45:00Z"
+  },
+  {
+    "id": "here-river-hangang",
+    "title": "HERE RIVER / HANGANG",
+    "url": "https://hereriver.com/hangang/?lang=en",
+    "description": "Take a quiet walk along a virtual stretch of Seoul’s Han River, or just sit by the water. No scores, quests, or checklist.",
+    "category": "Ambient Visual",
+    "language": "en",
+    "tags": [
+      "quiet",
+      "relaxing",
+      "interactive",
+      "3d",
+      "riverside"
+    ],
+    "status": "alive",
+    "featured": false,
+    "added_at": "2026-11-23",
+    "last_http_code": 200,
+    "last_latency_ms": 1629,
+    "last_checked_at": "2026-11-23T07:10:28Z"
   }
 ]
