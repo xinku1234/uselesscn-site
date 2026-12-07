@@ -3748,5 +3748,25 @@
     "last_http_code": 200,
     "last_latency_ms": 1629,
     "last_checked_at": "2026-11-23T07:10:28Z"
+  },
+  {
+    "id": "1414-receipt-for-a-receipt",
+    "title": "1414 — A Receipt for a Receipt",
+    "url": "https://1414.fyi/receipts",
+    "description": "What if the receipt was the only thing you bought? Browse free samples from an art project where each receipt’s number is its price in US dollars.",
+    "category": "Weird Interactive",
+    "language": "en",
+    "tags": [
+      "art",
+      "receipts",
+      "weird",
+      "conceptual"
+    ],
+    "status": "alive",
+    "featured": false,
+    "added_at": "2026-12-07",
+    "last_http_code": 200,
+    "last_latency_ms": 160,
+    "last_checked_at": "2026-12-07T07:41:44Z"
   }
 ]
