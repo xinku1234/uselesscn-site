@@ -3768,5 +3768,25 @@
     "last_http_code": 200,
     "last_latency_ms": 160,
     "last_checked_at": "2026-12-07T07:41:44Z"
+  },
+  {
+    "id": "pancake-moji-simulator",
+    "title": "Pancake Moji Simulator",
+    "url": "https://hitgames.io/games/pancake-moji-simulator/",
+    "description": "Choose chocolate, strawberry, or maple syrup, doodle on a pancake with touch, mouse, or keyboard, and save your design as a PNG.",
+    "category": "Drawing Toy",
+    "language": "en",
+    "tags": [
+      "drawing",
+      "pancake",
+      "interactive",
+      "keyboard"
+    ],
+    "status": "alive",
+    "featured": false,
+    "added_at": "2026-12-09",
+    "last_http_code": 200,
+    "last_latency_ms": 92,
+    "last_checked_at": "2026-12-09T11:26:32Z"
   }
 ]
