@@ -3788,5 +3788,25 @@
     "last_http_code": 200,
     "last_latency_ms": 92,
     "last_checked_at": "2026-12-09T11:26:32Z"
+  },
+  {
+    "id": "charm-bracelet-studio",
+    "title": "Charm Bracelet Studio",
+    "url": "https://www.playdrop.ai/@ministudio/charm-bracelet-studio",
+    "description": "Thread beads to match a sketch or make your own bracelet. Close the clasp, then share a pattern code with a friend to remix.",
+    "category": "Creative Toy",
+    "language": "en",
+    "tags": [
+      "bracelet",
+      "beads",
+      "creative",
+      "interactive"
+    ],
+    "status": "alive",
+    "featured": false,
+    "added_at": "2026-12-18",
+    "last_http_code": 200,
+    "last_latency_ms": 0,
+    "last_checked_at": "2026-12-18T07:05:43Z"
   }
 ]
