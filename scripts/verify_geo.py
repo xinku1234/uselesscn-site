@@ -126,7 +126,7 @@ if playful_tool_page_path.exists():
     index_text = (ROOT / "index.html").read_text(encoding="utf-8")
     require("playful-browser-tools.html" in index_text, "homepage links playful browser tools page")
 
-for new_site_id in ["slow-roads", "oimo-life", "google-gravity"]:
+for new_site_id in ["slow-roads", "oimo-life", "google-gravity", "save-the-blocks"]:
     require(any(s.get("id") == new_site_id for s in sites), f"site pool includes {new_site_id}")
 
 free_games_path = ROOT / "free-browser-games.html"
@@ -141,6 +141,7 @@ if free_games_path.exists():
         "The Wiki Game",
         "Akinator",
         "Hextris",
+        "Save the Blocks",
         "Sponsor slot",
         "FAQPage",
     ]:
@@ -149,6 +150,12 @@ if free_games_path.exists():
     require("Free browser games for quick breaks" in llms_text, "llms.txt includes free browser games page")
     index_text = (ROOT / "index.html").read_text(encoding="utf-8")
     require("free-browser-games.html" in index_text, "homepage links free browser games page")
+tiny_games_path = ROOT / "tiny-browser-games.html"
+require(tiny_games_path.exists(), "tiny browser games SEO page exists")
+if tiny_games_path.exists():
+    tiny_games = tiny_games_path.read_text(encoding="utf-8")
+    require("Save the Blocks" in tiny_games, "tiny browser games page includes Save the Blocks")
+    require("https://puzzleblocktorture.com/save-the-blocks" in tiny_games, "tiny browser games page links to Save the Blocks")
 require("https://uselesscn.cyou/advertise.html" in llms_text, "llms.txt includes sponsor review page")
 robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
 require("ai-input=yes" in robots and "ai-train=no" in robots, "robots declares AI search input allowed and AI training reserved")

@@ -3808,5 +3808,25 @@
     "last_http_code": 200,
     "last_latency_ms": 0,
     "last_checked_at": "2026-12-18T07:05:43Z"
+  },
+  {
+    "id": "save-the-blocks",
+    "title": "Save the Blocks",
+    "url": "https://puzzleblocktorture.com/save-the-blocks",
+    "description": "Fit expressive block shapes into a tray, then send every leftover piece on a tiny train ride in this playful browser puzzle.",
+    "category": "Puzzle Game",
+    "language": "en",
+    "tags": [
+      "puzzle",
+      "blocks",
+      "browser-game",
+      "train"
+    ],
+    "status": "alive",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "last_http_code": 200,
+    "last_latency_ms": 955,
+    "last_checked_at": "2026-12-25T04:06:23Z"
   }
 ]
