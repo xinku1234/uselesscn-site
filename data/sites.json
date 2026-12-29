@@ -3828,5 +3828,5 @@
     "last_http_code": 200,
     "last_latency_ms": 955,
     "last_checked_at": "2026-12-25T04:06:23Z"
-  }
+  }, {"id": "strada-sera", "title": "Strada Sera", "url": "https://stradasera.com/", "description": "Take a car up a quiet Alpine mountain road to a coastal lighthouse in this free browser driving escape.", "category": "Ambient Driving Toy", "language": "en", "tags": ["driving", "relaxing", "3d", "browser-game"], "status": "alive", "featured": false, "added_at": "2026-12-28", "last_http_code": 200, "last_latency_ms": 0, "last_checked_at": "2026-12-28T18:45:00Z"}, {"id": "triple-hunt", "title": "Triple Hunt", "url": "https://whohidit.com/play?view=triple", "description": "Spot three hidden objects in order before a 15-second timer runs out. Tap a decoy and lose two seconds in this fast solo browser game.", "category": "Tiny Game", "language": "en", "tags": ["hidden-object", "quick-game", "solo", "browser-game"], "status": "alive", "featured": false, "added_at": "2026-12-28", "last_http_code": 200, "last_latency_ms": 0, "last_checked_at": "2026-12-28T18:45:00Z"}
 ]
